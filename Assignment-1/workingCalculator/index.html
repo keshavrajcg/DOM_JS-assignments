@@ -140,7 +140,22 @@
     body{
         display: flex;
     }
-   
+    
+    @media (max-width: 380px) {
+    button {
+        width: 55px;
+        height: 55px;
+        font-size: large;
+    }
+
+    #display {
+        font-size: 2.5em;
+    }
+
+    #zero {
+        height: 60px;
+    }
+}
     </style>
 </head>
 
@@ -160,11 +175,11 @@
                 <button id="backspace">
                     <p class="bcolor"><sup><-</sup></p>
                 </button>
-                <button>
-                    <p id="%">%</p>
+                <button id="%">
+                    <p >%</p>
                 </button>
-                <button>
-                    <p id="/">/</p>
+                <button id="/">
+                    <p >/</p>
                 </button>
             </div>
 
