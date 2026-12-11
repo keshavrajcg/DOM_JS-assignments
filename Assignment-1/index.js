@@ -213,6 +213,25 @@ function cotef() {
     author.innerHTML = quotes[random].author
 }
 
+// // or
+// let btn = document.getElementById("btn")
+// console. log(btn)
+
+// btn.addEventListener("click",randomQoute)
+
+// let q = [{qoute:"Lorem ipsum dolor sit amet consectetu 
+// adipisicing elit. Sint, illum?",author :"abc"}, {qoute:"2",
+// author: "seccond author"}, {qoute: "3", author:"third
+// author"}, {qoute: "4", author:"fourth author"}, {qoute: "5",
+// author: "fifth author"}, {qoute:"6", author:"sixth author"}]
+
+// function randomQoute(){
+// let ind = Math.floor(Math.random()*6)
+// console.log(ind)
+// }
+
+
+
 // Q10
 let inp = document.getElementById("txt1")
 let tsk = document.getElementById("task")

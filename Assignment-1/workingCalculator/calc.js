@@ -176,7 +176,7 @@ function powerfunc(){
     result.innerHTML=expression;
 }
 
-// This was added by ai ngl;
+// Had to take help for this function by ai ngl;
 function adjustFont(){
     result.style.fontSize = "4em";
 
