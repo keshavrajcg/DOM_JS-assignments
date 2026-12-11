@@ -140,8 +140,29 @@
     body{
         display: flex;
     }
-    
-    @media (max-width: 380px) {
+            
+   @media (max-width: 480px) {
+    .main,
+    .cover,
+    #opt {
+        width: 100%;
+    }
+
+    .main {
+        max-width: 420px;
+    }
+
+    #display {
+        width: 85%;
+    }
+
+    body {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 380px) {
     button {
         width: 55px;
         height: 55px;
@@ -156,6 +177,7 @@
         height: 60px;
     }
 }
+   
     </style>
 </head>
 
